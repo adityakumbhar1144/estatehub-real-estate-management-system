@@ -1,0 +1,1 @@
+See README.md. Quick start: npm install, then npm run dev (PHP API) or npm run mock + npm run dev:mock (no PHP).
